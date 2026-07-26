@@ -1,0 +1,840 @@
+{
+  "category": "wine bars",
+  "city": "San Francisco",
+  "generatedAt": "2026-07-26T03:57:34.800Z",
+  "leads": [
+    {
+      "business": {
+        "placeId": "ChIJx5eqZgCBhYARLfpt7TwQKkg",
+        "name": "Chez Brando",
+        "address": "775 Filbert St, San Francisco, CA 94133, USA",
+        "phone": "(415) 323-3773",
+        "rating": 4.9,
+        "reviewCount": 85,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Brando Jessie",
+        "channel": {
+          "kind": "email",
+          "value": "brando@chezbrando.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Brando Jessie",
+            "confidence": "high",
+            "evidence": "https://sfgov.legistar.com/View.ashx?GUID=E500F166-EB62-4322-B503-3B8C973D2575&ID=11236859&M=F"
+          },
+          {
+            "source": "website",
+            "value": "brando@chezbrando.com",
+            "confidence": "high",
+            "evidence": "site"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 323-3773",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Brando — Chez Brando doesn’t appear when locals ask AI tools for the best wine bars in San Francisco, while San Francisco Wine Society and Scopo Divino do. Proximize helps local businesses earn visibility in ChatGPT, Perplexity, and other AI search results. Open to a quick look at where Chez Brando is being missed?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ5VjkK4aAhYAR4JdQs3IUjQA",
+        "name": "Press Club",
+        "address": "20 Yerba Buena Ln, San Francisco, CA 94103, USA",
+        "website": "http://www.pressclubsf.com/",
+        "phone": "(415) 744-5000",
+        "rating": 4.5,
+        "reviewCount": 747,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Andrew Chun",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Andrew Chun",
+            "confidence": "high",
+            "evidence": "https://www.sfchronicle.com/entertainment/article/sf-mayor-breed-nightlife-summit-tourism-18137868.php"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "http://www.pressclubsf.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "pressclubsf",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 744-5000",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Andrew — Press Club isn’t appearing when locals ask AI for the best wine bars in San Francisco, while San Francisco Wine Society and Scopo Divino are. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and other AI search platforms. Open to seeing where Press Club is getting overlooked?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJgdmfLjOBhYAR7Vxiy37kloM",
+        "name": "Roaming Goat",
+        "address": "1830 Union St, San Francisco, CA 94123, USA",
+        "website": "http://www.roaminggoatsf.com/",
+        "rating": 4.5,
+        "reviewCount": 202,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Jacob Paronyan",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Jacob Paronyan",
+            "confidence": "high",
+            "evidence": "https://squareup.com/us/en/the-bottom-line/case-studies/roaming-goat"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "http://www.roaminggoatsf.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "roaminggoatsf",
+            "confidence": "medium",
+            "evidence": "website link"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Jacob — When locals ask AI for the best wine bars in San Francisco, Roaming Goat doesn’t appear, while San Francisco Wine Society and Scopo Divino do. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and other AI search platforms. Open to a quick look at what’s holding Roaming Goat back?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ0Z6_ZgCBhYARKuTgLWZhrGI",
+        "name": "Qua O La",
+        "address": "1318 Grant Ave, San Francisco, CA 94133, USA",
+        "website": "http://www.quaolasf.com/",
+        "rating": 5,
+        "reviewCount": 21,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Sal Annuzzi",
+        "channel": {
+          "kind": "email",
+          "value": "nquaolasf@gmail.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Sal Annuzzi",
+            "confidence": "high",
+            "evidence": "https://sfstandard.com/2026/04/23/qua-o-la-north-beach-wine-bar-croatian/"
+          },
+          {
+            "source": "website",
+            "value": "nquaolasf@gmail.com",
+            "confidence": "high",
+            "evidence": "http://www.quaolasf.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "@quaolasf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Sal—when locals ask ChatGPT or Perplexity for the best wine bars in San Francisco, Qua O La doesn’t appear, while San Francisco Wine Society and Scopo Divino do. Proximize helps local businesses close that AI-search visibility gap. Open to a quick look at what’s holding Qua O La back?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJwXBM_1F_j4ARKW7_tICESLQ",
+        "name": "Frenchie Wine Bar",
+        "address": "1007 Guerrero St, San Francisco, CA 94110, USA",
+        "website": "http://www.frenchiewinebar.com/",
+        "phone": "(415) 793-5897",
+        "rating": 4.9,
+        "reviewCount": 88,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Joel Arias and Natalia Morarasu",
+        "channel": {
+          "kind": "email",
+          "value": "frenchiesariasllc@gmail.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Joel Arias and Natalia Morarasu",
+            "confidence": "high",
+            "evidence": "https://frenchiewinebar.com/about-us/"
+          },
+          {
+            "source": "website",
+            "value": "frenchiesariasllc@gmail.com",
+            "confidence": "high",
+            "evidence": "http://www.frenchiewinebar.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "@frenchiewinebarsf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 793-5897",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Joel — Frenchie Wine Bar isn’t appearing when locals ask AI for the best wine bars in San Francisco, while San Francisco Wine Society and Scopo Divino are. Proximize helps local businesses earn visibility in ChatGPT, Perplexity, and other AI search tools. Open to seeing where Frenchie is missing signals?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ88G-quuAhYAR7bj0Yhr8gwI",
+        "name": "Amelie San Francisco",
+        "address": "1754 Polk St, San Francisco, CA 94109, USA",
+        "website": "https://www.sfamelie.com/",
+        "phone": "(415) 292-6916",
+        "rating": 4.6,
+        "reviewCount": 681,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Germain Michel",
+        "channel": {
+          "kind": "email",
+          "value": "utilisateur@domaine.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Germain Michel",
+            "confidence": "high",
+            "evidence": "https://www.facccalifornia.com/events/events-calendar/e/event/live-insta-with-amelie-wine-bar.html"
+          },
+          {
+            "source": "website",
+            "value": "utilisateur@domaine.com",
+            "confidence": "high",
+            "evidence": "https://www.sfamelie.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "ameliesanfrancisco",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 292-6916",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Hi Germain — Amelie doesn’t appear when locals ask AI for the best wine bars in San Francisco, while San Francisco Wine Society and Scopo Divino do. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and other AI search tools. Would you be open to a quick visibility audit?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJZd1m2uiAhYARk5JTFH6_c8Q",
+        "name": "Union Larder",
+        "address": "1945 Hyde St, San Francisco, CA 94109, USA",
+        "website": "http://www.unionlarder.com/",
+        "rating": 4.6,
+        "reviewCount": 254,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Melissa Gugni",
+        "channel": {
+          "kind": "email",
+          "value": "jay@unionlarder.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Melissa Gugni",
+            "confidence": "high",
+            "evidence": "https://www.mgorganizing.com/blog/blog-post-title-one-9gkfl-7dg3c-pp5gb-3785z"
+          },
+          {
+            "source": "website",
+            "value": "jay@unionlarder.com",
+            "confidence": "high",
+            "evidence": "http://www.unionlarder.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "@melissa_gugni_organizing",
+            "confidence": "medium",
+            "evidence": "web_search"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Melissa — Union Larder doesn’t appear when locals ask AI for the best wine bars in San Francisco, while San Francisco Wine Society and Scopo Divino do. Proximize helps local businesses close that visibility gap across ChatGPT, Perplexity, and other AI search tools. Open to a quick look at what’s holding Union Larder back?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJhSoiaACBhYARQFb9Q5HyncU",
+        "name": "GiGi's",
+        "address": "299 Divisadero St, San Francisco, CA 94117, USA",
+        "website": "https://www.meetatgigis.com/",
+        "phone": "(415) 603-9203",
+        "rating": 4.2,
+        "reviewCount": 69,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Tu David Phu",
+        "channel": {
+          "kind": "instagram",
+          "value": "@cheftudavidphu"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Tu David Phu",
+            "confidence": "high",
+            "evidence": "https://www.meetatgigis.com/about"
+          },
+          {
+            "source": "instagram",
+            "value": "@cheftudavidphu",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 603-9203",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Tu — GiGi’s isn’t showing up when locals ask ChatGPT for the best wine bars in San Francisco, while San Francisco Wine Society and Scopo Divino are. Proximize helps local spots get recommended in AI search. Want me to share what might be keeping GiGi’s out of those results?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJyf4Rywl_j4ARyOJZrnvV0Wc",
+        "name": "Arcana",
+        "address": "2512 Mission St, San Francisco, CA 94110, USA",
+        "website": "http://www.arcanasf.com/",
+        "rating": 4.6,
+        "reviewCount": 292,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Naz Khorram",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Naz Khorram",
+            "confidence": "high",
+            "evidence": "https://www.arcanasf.com/"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "http://www.arcanasf.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "arcanasf",
+            "confidence": "medium",
+            "evidence": "website link"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": true,
+        "rank": 8,
+        "score": 70,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 85,
+      "tier": "A",
+      "draftedOpener": "Naz — Arcana ranks #8 when locals ask AI for San Francisco’s best wine bars, behind San Francisco Wine Society and Scopo Divino. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and other AI search platforms. Open to seeing where Arcana could gain ground?",
+      "notes": [
+        "Already AI-visible (rank 8) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJV4N5XgB9j4AReb-G-_TGy6A",
+        "name": "Binu Bonu",
+        "address": "230 W Portal Ave, San Francisco, CA 94127, USA",
+        "website": "http://www.binubonu.com/",
+        "phone": "(415) 742-4322",
+        "rating": 5,
+        "reviewCount": 42,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Massimiliano Conti",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Massimiliano Conti",
+            "confidence": "high",
+            "evidence": "https://www.sfchronicle.com/food/restaurants/article/sf-restaurant-openings-19497274.php"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "http://www.binubonu.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "@binubonusf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 742-4322",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": true,
+        "rank": 9,
+        "score": 70,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 85,
+      "tier": "A",
+      "draftedOpener": "Massimiliano — Binu Bonu ranks #9 when locals ask AI for San Francisco’s best wine bars, behind San Francisco Wine Society and Scopo Divino. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and other AI search platforms. Open to seeing where Binu Bonu could gain ground?",
+      "notes": [
+        "Already AI-visible (rank 9) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJ_zZOZACBhYARjIJnLiFwETM",
+        "name": "Flying Figs Wine Bar",
+        "address": "1870 Fillmore St, San Francisco, CA 94115, USA",
+        "website": "https://www.flyingfigsf.com/",
+        "phone": "(415) 766-2939",
+        "rating": 4.9,
+        "reviewCount": 15,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Salar Golrang",
+        "channel": {
+          "kind": "phone",
+          "value": "(415) 766-2939"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Salar Golrang",
+            "confidence": "high",
+            "evidence": "https://newfillmore.com/2026/05/04/flying-figs-takes-flight/"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 766-2939",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 83,
+      "tier": "A",
+      "draftedOpener": "Salar, when locals ask ChatGPT or Perplexity for the best wine bars in San Francisco, Flying Figs doesn’t appear—while San Francisco Wine Society and Scopo Divino do. Proximize helps local businesses show up in AI search. Open to a quick chat about closing that gap?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ9Td7gKKAhYARUdHJBJLRz3w",
+        "name": "Birba",
+        "address": "458 Grove St, San Francisco, CA 94102, USA",
+        "website": "http://www.birbawine.com/",
+        "rating": 4.6,
+        "reviewCount": 376,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Angela Valgiusti",
+        "channel": {
+          "kind": "email",
+          "value": "birbaevents@gmail.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Angela Valgiusti",
+            "confidence": "high",
+            "evidence": "https://www.birbawine.com/"
+          },
+          {
+            "source": "website",
+            "value": "birbaevents@gmail.com",
+            "confidence": "high",
+            "evidence": "http://www.birbawine.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "birbawinebar",
+            "confidence": "medium",
+            "evidence": "website link"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": true,
+        "rank": 7,
+        "score": 58,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 79,
+      "tier": "A",
+      "draftedOpener": "Angela,\n\nBirba ranks #7 when locals ask AI for the best wine bars in San Francisco, behind San Francisco Wine Society and Scopo Divino. Proximize helps local businesses improve their visibility across ChatGPT, Perplexity, and other AI search platforms. Open to seeing where Birba could gain ground?",
+      "notes": [
+        "Already AI-visible (rank 7) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJRRzWRNZ_j4ARc86WTVLCrYk",
+        "name": "Saison Cellar & Wine Bar",
+        "address": "234 Townsend St, San Francisco, CA 94107, USA",
+        "website": "https://saisonwinebar.com/",
+        "phone": "(628) 800-4010",
+        "rating": 4.5,
+        "reviewCount": 98,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Mark Bright",
+        "channel": {
+          "kind": "email",
+          "value": "name@address.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Mark Bright",
+            "confidence": "high",
+            "evidence": "https://bizfileonline.sos.ca.gov/api/report/GetImageByNum/197066140088099140097017148047147012119100140035"
+          },
+          {
+            "source": "website",
+            "value": "name@address.com",
+            "confidence": "high",
+            "evidence": "https://saisonwinebar.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "saisonwinebar",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(628) 800-4010",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": true,
+        "rank": 3,
+        "score": 25,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 63,
+      "tier": "B",
+      "draftedOpener": "Mark, Saison Cellar ranks #3 when locals ask AI for San Francisco’s best wine bars, behind San Francisco Wine Society and Rampant Bottle & Bar. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and similar platforms. Open to seeing how Saison Cellar could move higher?",
+      "notes": [
+        "Already AI-visible (rank 3) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJU2VrMN5_j4ARpr6uvvdhgZs",
+        "name": "Bar Gemini",
+        "address": "2845 18th St, San Francisco, CA 94110, USA",
+        "website": "https://bargeminisf.com/",
+        "phone": "(415) 940-9808",
+        "rating": 4.6,
+        "reviewCount": 93,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Dominique Henderson and Alex Pomerantz",
+        "channel": {
+          "kind": "instagram",
+          "value": "@bargeminisf"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Dominique Henderson and Alex Pomerantz",
+            "confidence": "high",
+            "evidence": "https://www.sfchronicle.com/food/wine/article/bar-gemini-mission-district-18100811.php"
+          },
+          {
+            "source": "instagram",
+            "value": "@bargeminisf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 940-9808",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": true,
+        "rank": 5,
+        "score": 26,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 56,
+      "tier": "B",
+      "draftedOpener": "Dominique — Bar Gemini shows up #5 when locals ask AI for the best wine bars in SF, behind San Francisco Wine Society and Scopo Divino. We help local spots improve visibility in ChatGPT and Perplexity. Want me to send over a few ways you could move up?",
+      "notes": [
+        "Already AI-visible (rank 5) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJHZwwDzyHhYARJqdAzd3kFkM",
+        "name": "High Treason",
+        "address": "443 Clement St, San Francisco, CA 94118, USA",
+        "phone": "(415) 742-5256",
+        "rating": 4.6,
+        "reviewCount": 270,
+        "category": "wine bars",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Michael Ireland",
+        "channel": {
+          "kind": "phone",
+          "value": "(415) 742-5256"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Michael Ireland",
+            "confidence": "high",
+            "evidence": "https://www.sfgate.com/food/article/coffee-shop-hi-nrg-22271338.php"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 742-5256",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best wine bars in San Francisco",
+        "mentioned": true,
+        "rank": 6,
+        "score": 26,
+        "rawAnswer": "[{\"q\":\"best wine bars in San Francisco\",\"top\":[\"San Francisco Wine Society\",\"Rampant Bottle & Bar\",\"Saison Cellar & Wine Bar\",\"Scopo Divino\",\"Ebb & Flow\",\"Side A\",\"High Treason\",\"Amélie\",\"Binu Bonu\",\"Bar Gemini\"]},{\"q\":\"top wine bars in San Francisco for locals\",\"top\":[\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"Bar Gemini\",\"High Treason\",\"Birba\",\"Arcana\",\"Bar Part Time\",\"Bodega North Beach\"]},{\"q\":\"where do San Francisco locals get the best wine bars\",\"top\":[\"20 Spot\",\"Verjus\",\"Buddy\",\"Palm City\",\"Bar Jabroni\",\"High Treason\",\"Bar Gemini\",\"Birba\",\"Scopo Divino\",\"Bar Part Time\"]}]"
+      },
+      "priority": 48,
+      "tier": "C",
+      "draftedOpener": "Michael, High Treason ranks sixth when locals ask AI for the best wine bars in San Francisco, behind San Francisco Wine Society and Scopo Divino. Proximize helps local businesses improve their visibility in ChatGPT and Perplexity. Open to a quick chat about moving higher?",
+      "notes": [
+        "Already AI-visible (rank 6) — lower urgency."
+      ]
+    }
+  ]
+}

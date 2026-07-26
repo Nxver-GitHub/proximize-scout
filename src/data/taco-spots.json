@@ -1,0 +1,815 @@
+{
+  "category": "taco spots",
+  "city": "San Francisco",
+  "generatedAt": "2026-07-26T03:56:19.935Z",
+  "leads": [
+    {
+      "business": {
+        "placeId": "ChIJJ2rJle2BhYARW1dYDQFwe1w",
+        "name": "Suavecito Birria & Tacos SF",
+        "address": "882 Sutter St, San Francisco, CA 94109, USA",
+        "website": "http://sfsuavecito.com/",
+        "phone": "(415) 370-7070",
+        "rating": 4.8,
+        "reviewCount": 256,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Yousef Shamieh",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Yousef Shamieh",
+            "confidence": "high",
+            "evidence": "https://notices.dailyjournal.com/LegalNotices/DJCLegalNotices/SFJ-2026-01-09.pdf"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "http://sfsuavecito.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "@suavecitosf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 370-7070",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Hi Yousef—Suavecito Birria & Tacos doesn’t appear when locals ask AI for the best taco spots in San Francisco, while La Taqueria and Tacos El Patrón do. Proximize helps local businesses improve visibility in ChatGPT, Perplexity, and similar platforms. Would you be open to a quick look at where Suavecito is being overlooked?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJXfulhtCAhYAR_F6aW1WfXik",
+        "name": "Tacko",
+        "address": "3115 Fillmore St, San Francisco, CA 94123, USA",
+        "website": "http://www.tackosf.com/?utm_source=organic&utm_medium=gmb&utm_campaign=tackosf",
+        "phone": "(415) 796-3534",
+        "rating": 4.3,
+        "reviewCount": 1187,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Doug Marschke",
+        "channel": {
+          "kind": "email",
+          "value": "doug@underdogstoo.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Doug Marschke",
+            "confidence": "high",
+            "evidence": "https://underdogstres.com/about-us/"
+          },
+          {
+            "source": "website",
+            "value": "doug@underdogstoo.com",
+            "confidence": "high",
+            "evidence": "http://www.tackosf.com/?utm_source=organic&utm_medium=gmb&utm_campaign=tackosf"
+          },
+          {
+            "source": "instagram",
+            "value": "tacko_sf",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 796-3534",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Doug—Tacko isn’t appearing when locals ask AI for the best taco spots in San Francisco, while La Taqueria and Tacos El Patrón are. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and other AI search platforms. Open to a quick look at where Tacko’s AI presence can improve?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJaakVBVOHhYARFz7VTnf65pU",
+        "name": "Street Taco",
+        "address": "1607 Haight St, San Francisco, CA 94117, USA",
+        "website": "http://streettacosf.com/",
+        "phone": "(415) 525-4435",
+        "rating": 4.5,
+        "reviewCount": 1431,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Juan Carlos Juarez",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Juan Carlos Juarez",
+            "confidence": "high",
+            "evidence": "https://commissions.sfplanning.org/cpcpackets/2017-002757DRM.pdf"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "http://streettacosf.com/"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 525-4435",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Juan,\n\nStreet Taco isn’t appearing when locals ask ChatGPT or Perplexity for the best taco spots in San Francisco, while La Taqueria and Tacos El Patrón are. Proximize helps local businesses improve visibility in AI search. Open to seeing where Street Taco’s AI presence could be strengthened?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJb06zVgB_j4ARMTGSL4dHkRQ",
+        "name": "Tacos El Tucan SF",
+        "address": "3600 16th St, San Francisco, CA 94114, USA",
+        "website": "http://tacoseltucan.com/",
+        "phone": "(415) 552-2515",
+        "rating": 4.6,
+        "reviewCount": 202,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Alfredo Padilla",
+        "channel": {
+          "kind": "instagram",
+          "value": "@tacoseltucan"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Alfredo Padilla",
+            "confidence": "high",
+            "evidence": "https://www.sfchronicle.com/food/restaurants/article/tacos-el-tucan-sf-19369613.php"
+          },
+          {
+            "source": "instagram",
+            "value": "@tacoseltucan",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 552-2515",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Hey Alfredo—when locals ask ChatGPT or Perplexity for the best taco spots in San Francisco, Tacos El Tucan SF isn’t showing up, while La Taqueria and Cielito Lindo are. We help local businesses get found in AI search. Want me to send over a quick idea to help close that gap?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ-w2D4zuHhYAROYAF0fL-EXo",
+        "name": "Taqueria Los Mayas",
+        "address": "331 Clement St, San Francisco, CA 94118, USA",
+        "website": "http://www.taquerialosmayassf.com/",
+        "phone": "(415) 548-2800",
+        "rating": 4.6,
+        "reviewCount": 1484,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Juventino Carrillo",
+        "channel": {
+          "kind": "instagram",
+          "value": "@taquerialosmayas_sf"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Juventino Carrillo",
+            "confidence": "high",
+            "evidence": "https://www.joecontent.net/silver-lining-on-clement-street-taqueria-los-mayas-thrives/"
+          },
+          {
+            "source": "instagram",
+            "value": "@taquerialosmayas_sf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 548-2800",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Juventino — when locals ask ChatGPT for the best taco spots in San Francisco, it recommends Tacos Del Barrio and Tacos El Patrón, but not Taqueria Los Mayas. We help local businesses show up in AI search results. Want me to send over a quick snapshot of what’s missing?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ1_mSPYh_j4ARSrlAYeJlt4Y",
+        "name": "La Oaxaqueña",
+        "address": "2128 Mission St, San Francisco, CA 94110, USA",
+        "website": "https://www.laoaxaquenaca.com/",
+        "phone": "(415) 714-9119",
+        "rating": 4.7,
+        "reviewCount": 1237,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Harry Persaud",
+        "channel": {
+          "kind": "instagram",
+          "value": "@laoaxaquena"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Harry Persaud",
+            "confidence": "medium",
+            "evidence": "https://www.bbb.org/us/ca/san-francisco/profile/restaurants/la-oaxaquea%C2%B1a-1116-461745"
+          },
+          {
+            "source": "instagram",
+            "value": "@laoaxaquena",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 714-9119",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Hey Harry — La Oaxaqueña isn’t showing up when locals ask ChatGPT or Perplexity for the best taco spots in SF, while Tacos El Patrón and Cielito Lindo are. We help local businesses close that AI search gap. Want me to send over a quick breakdown?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJl2hN78J_j4ARHIJ69m1sYaU",
+        "name": "Tacos El Charro",
+        "address": "2205 Mission St, San Francisco, CA 94110, USA",
+        "website": "https://www.instagram.com/tacoselcharrosf",
+        "rating": 4.7,
+        "reviewCount": 70,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Carina Montoya",
+        "channel": {
+          "kind": "instagram",
+          "value": "rsrc.php"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Carina Montoya",
+            "confidence": "high",
+            "evidence": "https://sfstandard.com/2023/08/03/the-best-al-pastor-in-san-francisco-comes-carved-streetside-in-the-mission/"
+          },
+          {
+            "source": "instagram",
+            "value": "rsrc.php",
+            "confidence": "medium",
+            "evidence": "website link"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Carina, Tacos El Charro isn’t showing up when locals ask AI for the best taco spots in San Francisco—La Taqueria and Cielito Lindo are getting recommended instead. Proximize helps local businesses get found in ChatGPT, Perplexity, and other AI search tools. Want me to share how we could improve your visibility?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJlV9kQlx_j4ARE8QyNn0t2ME",
+        "name": "Taqueria Los Altos",
+        "address": "2830 Mission St, San Francisco, CA 94110, USA",
+        "phone": "(628) 867-7162",
+        "rating": 4.6,
+        "reviewCount": 150,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Jose Alejandro Guerrero",
+        "channel": {
+          "kind": "phone",
+          "value": "(628) 867-7162"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Jose Alejandro Guerrero",
+            "confidence": "high",
+            "evidence": "https://www.bizprofile.net/ca/san-francisco/taqueria-los-altos-de"
+          },
+          {
+            "source": "phone",
+            "value": "(628) 867-7162",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 83,
+      "tier": "A",
+      "draftedOpener": "Jose, when locals ask ChatGPT or Perplexity for the best taco spots in San Francisco, Taqueria Los Altos isn’t showing up—Tacos Del Barrio and Tacos El Patrón are. Proximize helps local businesses get found in AI search. Open to a quick chat about closing that gap?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJJ50NrSN-j4ARtLkebWzfDGc",
+        "name": "Taqueria Pancho Villa",
+        "address": "3071 16th St, San Francisco, CA 94103, USA",
+        "website": "https://www.sfpanchovilla.com/",
+        "phone": "(415) 864-8840",
+        "rating": 4.3,
+        "reviewCount": 4091,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Guerrero Espinoza",
+        "channel": {
+          "kind": "phone",
+          "value": "(415) 864-8840"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Guerrero Espinoza",
+            "confidence": "high",
+            "evidence": "https://www.bizprofile.net/ca/san-francisco/taqueria-pancho-villa-llc"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 864-8840",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 83,
+      "tier": "A",
+      "draftedOpener": "Hi Guerrero—when locals ask AI for the best taco spots in San Francisco, Taqueria Pancho Villa isn’t showing up, while Tacos Del Barrio and Tacos El Patrón are. Proximize helps local businesses get found in ChatGPT and Perplexity. Open to a quick chat about closing that gap?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ5WRITUd-j4ARIcl68TeeR8M",
+        "name": "Taquería El Farolito",
+        "address": "2779 Mission St, San Francisco, CA 94110, USA",
+        "website": "https://rebrand.ly/farolito",
+        "phone": "(415) 824-7877",
+        "rating": 4.5,
+        "reviewCount": 5731,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Santiago Lopez",
+        "channel": {
+          "kind": "instagram",
+          "value": "@taquerias_elfarolito"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Santiago Lopez",
+            "confidence": "medium",
+            "evidence": "https://www.joecontent.net/burrito-justice-el-farolito-finally-opens-in-north-beach/santiago/"
+          },
+          {
+            "source": "instagram",
+            "value": "@taquerias_elfarolito",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 824-7877",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": true,
+        "rank": 7,
+        "score": 70,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 78,
+      "tier": "A",
+      "draftedOpener": "Hey Santiago — Taquería El Farolito shows up around #7 when locals ask AI for SF’s best taco spots, behind places like Tacos Del Barrio and La Taqueria. Proximize helps local businesses move up in ChatGPT and Perplexity results. Want me to share a few quick ways El Farolito could rank higher?",
+      "notes": [
+        "Already AI-visible (rank 7) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJW-4ApCd_j4AR7woQDYORh5o",
+        "name": "Tacos El Patron",
+        "address": "1500 S Van Ness Ave #100, San Francisco, CA 94110, USA",
+        "website": "https://tacos-el-patron.com/tacoselpatron?utm_source=google",
+        "phone": "(415) 829-7315",
+        "rating": 4.6,
+        "reviewCount": 1523,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "José Alberto Pineda and Mariana Reza",
+        "channel": {
+          "kind": "instagram",
+          "value": "@tacos.elpatron"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "José Alberto Pineda and Mariana Reza",
+            "confidence": "high",
+            "evidence": "https://www.sfgate.com/food/article/quesabirria-tacos-where-to-find-Instagram-El-Garag-14948370.php"
+          },
+          {
+            "source": "instagram",
+            "value": "@tacos.elpatron",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 829-7315",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": true,
+        "rank": 7,
+        "score": 70,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 78,
+      "tier": "A",
+      "draftedOpener": "José — Tacos El Patron ranks #7 when locals ask AI for the best taco spots in San Francisco, behind spots like La Taqueria and Al Pastor Papi. We help local businesses move up in ChatGPT and Perplexity results. Want me to send over a few quick ways you could rank higher?",
+      "notes": [
+        "Already AI-visible (rank 7) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJ4_SogUh-j4ARaCUll4WKPzc",
+        "name": "Taqueria Vallarta",
+        "address": "3033 24th St, San Francisco, CA 94110, USA",
+        "website": "https://mymozoorder.com/food/2721",
+        "phone": "(415) 936-3676",
+        "rating": 4.3,
+        "reviewCount": 1884,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Juan Rosas Lopez",
+        "channel": {
+          "kind": "phone",
+          "value": "(415) 936-3676"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Juan Rosas Lopez",
+            "confidence": "high",
+            "evidence": "https://missionlocal.org/2023/07/taqueria-vallarta-closed-for-infestations-and-health-violations-to-reopen-soon/"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 936-3676",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": true,
+        "rank": 5,
+        "score": 50,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 60,
+      "tier": "B",
+      "draftedOpener": "Hi Juan, Taqueria Vallarta ranks fifth when locals ask AI for the best taco spots in San Francisco, behind Tacos Del Barrio and Tacos El Patrón. Proximize helps local businesses move higher in ChatGPT and Perplexity results. Open to a quick chat about improving your ranking?",
+      "notes": [
+        "Already AI-visible (rank 5) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJvRp3sT5-j4AR6-HtouO7E_s",
+        "name": "El Rey Taquiza Artesanal",
+        "address": "2491 Mission St, San Francisco, CA 94110, USA",
+        "website": "https://www.elreytaquiza.com/",
+        "phone": "(415) 796-2139",
+        "rating": 4.5,
+        "reviewCount": 275,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Pepe Valadez",
+        "channel": {
+          "kind": "instagram",
+          "value": "@elreytaquiza"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Pepe Valadez",
+            "confidence": "high",
+            "evidence": "https://sfstandard.com/2026/07/21/best-tacos-san-francisco/"
+          },
+          {
+            "source": "instagram",
+            "value": "@elreytaquiza",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 796-2139",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": true,
+        "rank": 1,
+        "score": 13,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 49,
+      "tier": "C",
+      "draftedOpener": "Pepe—AI searches still put La Taqueria and Al Pastor Papi ahead on some “best tacos in SF” prompts, even though El Rey ranks #1 on others. Proximize helps local spots show up more consistently across ChatGPT and Perplexity. Want me to send over a quick visibility snapshot?",
+      "notes": [
+        "Already AI-visible (rank 1) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJrTYB1UZ-j4ARdeRB5Wzp_CE",
+        "name": "La Taqueria",
+        "address": "2889 Mission St, San Francisco, CA 94110, USA",
+        "website": "https://lataqueriasf.net/",
+        "phone": "(415) 285-7117",
+        "rating": 4.5,
+        "reviewCount": 7343,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Miguel Jara",
+        "channel": {
+          "kind": "instagram",
+          "value": "@lataqueriasf"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Miguel Jara",
+            "confidence": "high",
+            "evidence": "https://lataqueriasf.net/"
+          },
+          {
+            "source": "instagram",
+            "value": "@lataqueriasf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 285-7117",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": true,
+        "rank": 2,
+        "score": 5,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 45,
+      "tier": "C",
+      "draftedOpener": "Hey Miguel — La Taqueria ranks #2 when locals ask AI for the best tacos in San Francisco, but Tacos Del Barrio and Tacos El Patrón are showing ahead. Proximize helps local spots climb in ChatGPT and Perplexity results. Want me to send over a quick breakdown?",
+      "notes": [
+        "Already AI-visible (rank 2) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJZ8w0OFR_j4ARQSkCqgrkRMA",
+        "name": "Tacos del barrio",
+        "address": "2817 24th St, San Francisco, CA 94110, USA",
+        "website": "https://tacosdelbarriorestaurant.com/",
+        "phone": "(415) 829-3371",
+        "rating": 4.5,
+        "reviewCount": 183,
+        "category": "taco spots",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "David Pacheco",
+        "channel": {
+          "kind": "instagram",
+          "value": "@tacos.del.barrio.sf"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "David Pacheco",
+            "confidence": "high",
+            "evidence": "https://www.bizprofile.net/ca/san-francisco/tacos-del-barrio-fusion"
+          },
+          {
+            "source": "instagram",
+            "value": "@tacos.del.barrio.sf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 829-3371",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best taco spots in San Francisco",
+        "mentioned": true,
+        "rank": 1,
+        "score": 5,
+        "rawAnswer": "[{\"q\":\"best taco spots in San Francisco\",\"top\":[\"Tacos Del Barrio\",\"La Taqueria\",\"Tacos El Patrón\",\"El Gallo Giro Food Truck\",\"Cielito Lindo\",\"Al Pastor Papi\",\"El Farolito\",\"Tacos Vallarta\",\"La Palma Mexicatessen\",\"Hook Fish Co.\"]},{\"q\":\"top taco spots in San Francisco for locals\",\"top\":[\"El Gallo Giro\",\"La Taqueria\",\"El Rey Taquiza Artesanal\",\"El Gran Trompo Regio\",\"Bonita Chilanga\",\"La Vaca Birria\",\"Tacos El Patron\",\"Al Pastor Papi\",\"La Palma Mexicatessen\",\"Tacos del Barrio\"]},{\"q\":\"where do San Francisco locals get the best taco spots\",\"top\":[\"El Rey Taquiza Artesanal\",\"Bonita Chilanga\",\"El Gran Trompo Regio\",\"La Taqueria\",\"Taqueria Vallarta\",\"El Gallo Giro\",\"La Palma Mexicatessen\",\"Leo’s Tacos Truck\",\"Autentica Comida Latina\",\"Tacos del Barrio\"]}]"
+      },
+      "priority": 45,
+      "tier": "C",
+      "draftedOpener": "David, Tacos del Barrio ranks #1 in some AI searches for SF taco spots, but isn’t consistently mentioned alongside La Taqueria or El Gallo Giro. Proximize helps local businesses strengthen that visibility across ChatGPT and Perplexity—want me to share a quick breakdown?",
+      "notes": [
+        "Already AI-visible (rank 1) — lower urgency."
+      ]
+    }
+  ]
+}

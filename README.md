@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Proximize Scout
 
-## Getting Started
+**Prospecting for the physical world.** A GTM engine that finds the owner LinkedIn can't reach —
+and scores which local businesses most need to be found in AI search.
 
-First, run the development server:
+> There's no "Head of RevOps at Tony's Tacos." Modern GTM tooling assumes your buyer has a
+> LinkedIn title and a corporate domain. Local SMB owners don't. Scout is the prospecting engine
+> for Main Street: it triangulates the actual decision-maker from signals LinkedIn never has, and
+> quantifies each business's AI-search invisibility — the exact, provable reason they need GEO.
+
+Built as a core feature of **[Proximize](https://proximize.example)**, a GEO (Generative Engine
+Optimization) agency for local businesses. Demo scoped to **San Francisco** restaurants/cafes,
+taco spots, and wine bars.
+
+## What it does — the pipeline
+
+For a city + category, Scout runs **Find → Owner → GEO → Reach** per business:
+
+1. **Find** — local businesses via the Google Places API (New), restricted to an SF bounding box.
+2. **Owner triangulation** — reconciles a **website scrape** + **Instagram handle** + an **OpenAI
+   `web_search`** lookup into a best-guess owner and a reachable channel (directness-to-owner
+   priority: personal email → IG DM → phone → form). **Evidence-gated**: an owner name is withheld
+   unless it carries a real source URL — no fabricated contacts.
+3. **GEO gap** — asks ChatGPT (via `web_search`) three "best {category} in SF" variants, then
+   fuzzy-matches each business against the ranked answers. Not mentioned = **high gap = high need**.
+   The actual AI answer is kept as on-card evidence.
+4. **Reach + prioritize** — `priority = 0.5·geoGap + 0.5·reach` → tiers A/B/C, plus a channel-aware
+   **drafted opener** that cites the specific competitors they're missing next to.
+
+## Why it's interesting
+
+- Targets a segment the **entire modern GTM stack ignores** (no LinkedIn, no corporate domain).
+- **Evidence trail + honesty layer** throughout: withheld unconfirmed owners, "already AI-visible"
+  demotions, source links on every claim.
+- The GEO query runs **once per (category, city)** — all businesses are scored against one ranked
+  answer, so it's cheap and fast.
+
+## Stack
+
+- **Next.js 16** (App Router, React 19) · TypeScript (strict) · Tailwind v4
+- **Google Places API (New)** — `places:searchText`
+- **OpenAI Responses API** + built-in `web_search` tool
+- Deployed on **Vercel**
+
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cp .env.local.example .env.local   # add GOOGLE_PLACES_API_KEY + OPENAI_API_KEY
+npm install
+npm run dev                        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The landing serves **pre-computed** SF datasets (instant); the "Scout live" box runs the full
+pipeline on any category on demand (~1–2 min).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/lib/places.ts   Google Places (New) client
+src/lib/scrape.ts   first-party website signal scraping
+src/lib/owner.ts    owner triangulation + evidence gate
+src/lib/geo.ts      GEO-gap scoring (3 query variants, fuzzy match)
+src/lib/lead.ts     priority + tier + drafted opener
+src/app/api/*       search · enrich · demo
+src/data/*.json     pre-computed demo datasets
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by **Surya Pugazhenthi** for the AlphaForge GTME assignment (Part 2).

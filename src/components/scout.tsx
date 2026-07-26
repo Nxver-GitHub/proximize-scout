@@ -2,103 +2,118 @@
 
 import { useState } from "react";
 import type { Business, ScoredLead } from "@/lib/types";
+import { DEMOS, type Demo } from "@/lib/demo";
 import { BusinessCard } from "@/components/business-card";
 
-interface SearchResult {
-  businesses: Business[];
-  count: number;
-}
+const CITY = "San Francisco";
 
-export function Scout() {
-  const [city] = useState("San Francisco");
-  const [category, setCategory] = useState("coffee shops");
-  const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
-  const [result, setResult] = useState<SearchResult | null>(null);
-  const [leads, setLeads] = useState<ScoredLead[] | null>(null);
-  const [enriching, setEnriching] = useState(false);
-  const [error, setError] = useState<string>("");
+export function Scout({ initial }: { initial: Demo }) {
+  const [label, setLabel] = useState(initial.label);
+  const [leads, setLeads] = useState<ScoredLead[]>(initial.leads);
+  const [activeSlug, setActiveSlug] = useState<string | null>(initial.slug);
+  const [custom, setCustom] = useState("");
+  const [live, setLive] = useState<"idle" | "searching" | "scoring">("idle");
+  const [error, setError] = useState("");
 
-  async function enrich(businesses: Business[]) {
-    setEnriching(true);
+  async function loadDemo(slug: string, lbl: string) {
+    setError("");
+    setActiveSlug(slug);
+    setLabel(lbl);
     try {
-      const res = await fetch("/api/enrich", {
+      const res = await fetch(`/api/demo?slug=${slug}`);
+      const data = (await res.json()) as Demo;
+      if (res.ok) setLeads(data.leads);
+    } catch {
+      setError("Could not load that demo.");
+    }
+  }
+
+  async function runLive(e: React.FormEvent) {
+    e.preventDefault();
+    const category = custom.trim();
+    if (!category || live !== "idle") return;
+    setError("");
+    setActiveSlug(null);
+    setLabel(category);
+    setLive("searching");
+    try {
+      const s = await fetch(`/api/search?category=${encodeURIComponent(category)}&city=${encodeURIComponent(CITY)}`);
+      const sd = await s.json();
+      if (!s.ok) throw new Error(sd.error ?? "Search failed");
+      setLive("scoring");
+      const e2 = await fetch("/api/enrich", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ businesses }),
+        body: JSON.stringify({ businesses: sd.businesses as Business[] }),
       });
-      const data = await res.json();
-      if (res.ok && Array.isArray(data.leads)) setLeads(data.leads as ScoredLead[]);
-    } catch {
-      // Enrichment is best-effort; the business list still stands.
+      const ed = await e2.json();
+      if (!e2.ok) throw new Error(ed.error ?? "Scoring failed");
+      setLeads(ed.leads as ScoredLead[]);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Live scout failed");
     } finally {
-      setEnriching(false);
+      setLive("idle");
     }
   }
 
-  async function runSearch(e: React.FormEvent) {
-    e.preventDefault();
-    if (!category.trim()) return;
-    setStatus("loading");
-    setError("");
-    setLeads(null);
-    try {
-      const params = new URLSearchParams({ city, category });
-      const res = await fetch(`/api/search?${params}`);
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error ?? "Search failed");
-      setResult(data as SearchResult);
-      setStatus("done");
-      void enrich((data as SearchResult).businesses);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Search failed");
-      setStatus("error");
-    }
-  }
+  const busy = live !== "idle";
 
   return (
     <div className="w-full">
-      <form className="flex flex-col gap-2 sm:flex-row" onSubmit={runSearch}>
+      {/* Quick picks + live search */}
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        {DEMOS.map((d) => (
+          <button
+            key={d.slug}
+            onClick={() => loadDemo(d.slug, d.label)}
+            disabled={busy}
+            className={`rounded-full border px-3.5 py-1.5 text-sm transition-colors disabled:opacity-50 ${
+              activeSlug === d.slug ? "border-ink bg-ink text-white" : "border-line bg-panel text-muted hover:border-ink hover:text-ink"
+            }`}
+          >
+            {d.label}
+          </button>
+        ))}
+      </div>
+
+      <form onSubmit={runLive} className="mx-auto mt-3 flex max-w-md items-center gap-2">
         <input
-          aria-label="Category"
-          value={category}
-          onChange={(e) => setCategory(e.target.value)}
-          placeholder="coffee shops, taco spots, wine bars…"
-          className="flex-1 rounded-lg border border-neutral-300 bg-white px-4 py-2.5 text-sm outline-none placeholder:text-neutral-400 focus:border-neutral-900"
+          value={custom}
+          onChange={(e) => setCustom(e.target.value)}
+          placeholder="…or scout any category live (e.g. ramen, barbershops)"
+          disabled={busy}
+          className="flex-1 rounded-full border border-line bg-panel px-4 py-2 text-sm text-ink outline-none placeholder:text-faint focus:border-ink disabled:opacity-50"
         />
-        <div className="flex items-center rounded-lg border border-neutral-200 bg-neutral-50 px-4 py-2.5 text-sm text-neutral-500">
-          {city}
-        </div>
         <button
           type="submit"
-          disabled={status === "loading"}
-          className="rounded-lg bg-neutral-900 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-neutral-700 disabled:opacity-60"
+          disabled={busy || !custom.trim()}
+          className="rounded-full bg-accent px-4 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90 disabled:opacity-40"
         >
-          {status === "loading" ? "Scouting…" : "Scout"}
+          {live === "searching" ? "Finding…" : live === "scoring" ? "Scoring…" : "Scout live"}
         </button>
       </form>
 
-      {status === "error" && (
-        <p className="mt-4 rounded-lg bg-red-50 px-4 py-3 text-left text-sm text-red-700">{error}</p>
+      {error && <p className="mt-4 text-center text-sm text-accent">{error}</p>}
+      {busy && (
+        <p className="mt-4 text-center text-sm text-muted">
+          Running the full pipeline live for “{label}” — owner triangulation + GEO checks take ~1–2 min…
+        </p>
       )}
 
-      {status === "done" && result && (
-        <div className="mt-8 text-left">
-          <p className="mb-3 text-sm text-neutral-500">
-            {result.count} {category} found in {city}.
-            {enriching && <span className="text-neutral-400"> · scoring leads (owner + GEO gap)…</span>}
-            {leads && <span className="text-neutral-400"> · ranked by priority.</span>}
-          </p>
-          <ul className="space-y-3">
-            {leads
-              ? leads.map((lead, i) => (
-                  <BusinessCard key={lead.business.placeId} business={lead.business} rank={i + 1} lead={lead} />
-                ))
-              : result.businesses.map((b, i) => (
-                  <BusinessCard key={b.placeId} business={b} rank={i + 1} enriching={enriching} />
-                ))}
-          </ul>
+      {/* Results */}
+      <div className="mt-10 text-left">
+        <div className="mb-4 flex items-baseline justify-between">
+          <h2 className="text-sm text-muted">
+            <span className="font-medium text-ink">{leads.length}</span> {label.toLowerCase()} in {CITY} · ranked by priority
+          </h2>
+          <span className="hidden font-mono text-xs text-faint sm:inline">tier · priority = ½ GEO gap + ½ reach</span>
         </div>
-      )}
+        <ul className="grid gap-3">
+          {leads.map((lead, i) => (
+            <BusinessCard key={lead.business.placeId} rank={i + 1} lead={lead} index={i} />
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }

@@ -1,0 +1,812 @@
+{
+  "category": "coffee shops",
+  "city": "San Francisco",
+  "generatedAt": "2026-07-26T03:54:34.168Z",
+  "leads": [
+    {
+      "business": {
+        "placeId": "ChIJxSeXewB_j4AR6QwQgbWmrz0",
+        "name": "CoffeeShop | Bakery + Micro-Roastery",
+        "address": "900 22nd St, San Francisco, CA 94107, USA",
+        "website": "https://coffeeshopsf.com/",
+        "phone": "(415) 368-3802",
+        "rating": 4.4,
+        "reviewCount": 216,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Olga Boiko",
+        "channel": {
+          "kind": "email",
+          "value": "w@coffeeshopsf.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Olga Boiko",
+            "confidence": "high",
+            "evidence": "https://missionlocal.org/2022/05/people-we-meet-olga-boiko-mobilized-her-cafe-to-aid-her-native-ukraine/"
+          },
+          {
+            "source": "website",
+            "value": "w@coffeeshopsf.com",
+            "confidence": "high",
+            "evidence": "https://coffeeshopsf.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "sfcoffeeshop",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 368-3802",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Olga — CoffeeShop doesn’t appear when locals ask AI for the best coffee shops in San Francisco, while The Coffee Movement and Saint Frank Coffee do. Proximize helps local businesses earn visibility in ChatGPT, Perplexity, and other AI search results. Would you be open to a quick look at the gaps?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJX-cK-JWBhYARo3anVH2ZH2c",
+        "name": "Kopê House",
+        "address": "546 Laguna St, San Francisco, CA 94102, USA",
+        "website": "https://www.kopehouse.com/",
+        "rating": 5,
+        "reviewCount": 44,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Jared Hallinan; Alexander Ji; Carlos Lewis",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Jared Hallinan; Alexander Ji; Carlos Lewis",
+            "confidence": "high",
+            "evidence": "https://www.sfchronicle.com/food/restaurants/article/kope-house-opens-sf-22315603.php"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "https://www.kopehouse.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "kope.house",
+            "confidence": "medium",
+            "evidence": "website link"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Jared — when San Franciscans ask ChatGPT or Perplexity for the best local coffee shops, Kopê House is missing while The Coffee Movement and Saint Frank Coffee are recommended. Proximize helps local businesses gain visibility in AI search. Open to a quick look at where Kopê House is being overlooked?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJRTSapmZ_j4ARENjJCMfdDAM",
+        "name": "Hey Neighbor Cafe",
+        "address": "2 Burrows St, San Francisco, CA 94134, USA",
+        "website": "https://heyneighborcafe.com/",
+        "phone": "(415) 619-4091",
+        "rating": 4.5,
+        "reviewCount": 171,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Dee Derisse",
+        "channel": {
+          "kind": "email",
+          "value": "user@domain.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Dee Derisse",
+            "confidence": "high",
+            "evidence": "https://www.thebolditalic.com/april-eats-checklist-from-tortas-to-salvadoran-food/"
+          },
+          {
+            "source": "website",
+            "value": "user@domain.com",
+            "confidence": "high",
+            "evidence": "https://heyneighborcafe.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "heyneighborcafe",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 619-4091",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Dee—when locals ask ChatGPT or Perplexity for the best coffee shops in San Francisco, Hey Neighbor Cafe doesn’t appear, while The Coffee Movement and Saint Frank Coffee do. Proximize helps local businesses gain visibility in AI search. Would you be open to a quick look at where Hey Neighbor is being missed?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJrcoKeYqBhYAReNsG0XWfYZs",
+        "name": "Better Half Coffee",
+        "address": "1448 Pacific Ave, San Francisco, CA 94109, USA",
+        "website": "https://betterhalf.coffee/",
+        "rating": 4.9,
+        "reviewCount": 110,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Joshua Kaplowitz",
+        "channel": {
+          "kind": "email",
+          "value": "betterhalfcoffeesf@gmail.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Joshua Kaplowitz",
+            "confidence": "high",
+            "evidence": "https://www.betterhalf.coffee/about"
+          },
+          {
+            "source": "website",
+            "value": "betterhalfcoffeesf@gmail.com",
+            "confidence": "high",
+            "evidence": "https://betterhalf.coffee/"
+          },
+          {
+            "source": "instagram",
+            "value": "betterhalfcoffee",
+            "confidence": "medium",
+            "evidence": "website link"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 98,
+      "tier": "A",
+      "draftedOpener": "Hi Joshua,\n\nWhen locals ask ChatGPT or Perplexity for the best coffee shops in San Francisco, Better Half Coffee doesn’t appear, while The Coffee Movement and Saint Frank do. Proximize helps local businesses close that AI-search visibility gap. Would you be open to seeing where Better Half is being overlooked?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJL86gDJmBhYARjQPJ6NsYQZQ",
+        "name": "Delah Coffee",
+        "address": "370 4th St, San Francisco, CA 94107, USA",
+        "website": "https://delahcoffee.com/order-online/",
+        "phone": "(415) 377-2444",
+        "rating": 4.6,
+        "reviewCount": 1156,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Majed Jahamee",
+        "channel": {
+          "kind": "instagram",
+          "value": "delahcoffeehouse"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Majed Jahamee",
+            "confidence": "high",
+            "evidence": "https://whatnow.com/san-francisco/restaurants/delah-coffee-is-coming-to-fidi/"
+          },
+          {
+            "source": "instagram",
+            "value": "delahcoffeehouse",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 377-2444",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Majed—Delah Coffee isn’t showing up when locals ask AI for the best coffee shops in San Francisco, while The Coffee Movement and Saint Frank are. We help local businesses close that gap across ChatGPT and Perplexity. Want me to send over what we found?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJy8vmGC2BhYARu919i3bko-Q",
+        "name": "Doppio Coffee & Brunch",
+        "address": "1551 Mission St, San Francisco, CA 94103, USA",
+        "website": "https://doppiosf.com/",
+        "phone": "(628) 867-7985",
+        "rating": 4.8,
+        "reviewCount": 452,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Kubilay Cevik",
+        "channel": {
+          "kind": "instagram",
+          "value": "@doppiosf"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Kubilay Cevik",
+            "confidence": "high",
+            "evidence": "https://www.bizprofile.net/ca/san-francisco/sf1551-llc"
+          },
+          {
+            "source": "instagram",
+            "value": "@doppiosf",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(628) 867-7985",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Kubilay, Doppio isn’t showing up when locals ask AI for the best coffee shops in San Francisco, while The Coffee Movement and Saint Frank are. Proximize helps local businesses get found in ChatGPT, Perplexity, and other AI search tools. Want me to share what may be holding Doppio back?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJg1s92Sd-j4ARTKJr-IhF_-Q",
+        "name": "Sextant Coffee Roasters",
+        "address": "1415 Folsom St, San Francisco, CA 94103, USA",
+        "website": "http://sextantcoffee.com/",
+        "phone": "(415) 355-1415",
+        "rating": 4.4,
+        "reviewCount": 740,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Kinani Ahmed",
+        "channel": {
+          "kind": "instagram",
+          "value": "@sextantcoffee"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Kinani Ahmed",
+            "confidence": "high",
+            "evidence": "https://sextantcoffee.com/pages/about-us"
+          },
+          {
+            "source": "instagram",
+            "value": "@sextantcoffee",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 355-1415",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Kinani—when locals ask AI for the best coffee shops in San Francisco, Sextant doesn’t appear, while The Coffee Movement and Saint Frank do. Proximize helps local businesses show up in ChatGPT, Perplexity, and other AI searches. Open to seeing what’s holding Sextant back?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJ-4IyM2OBhYARv5mXa1iLa8U",
+        "name": "Sana’a cafe",
+        "address": "199 New Montgomery St, San Francisco, CA 94105, USA",
+        "website": "https://thesanaacafe.com/?utm_source=Google&utm_medium=Organic&utm_campaign=GBP",
+        "phone": "(415) 932-6935",
+        "rating": 4.6,
+        "reviewCount": 612,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Bassary Alreyashi",
+        "channel": {
+          "kind": "instagram",
+          "value": "sanaa_cafe"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Bassary Alreyashi",
+            "confidence": "high",
+            "evidence": "https://www.thenewstribune.com/entertainment/restaurants/tnt-diner/article311773030.html"
+          },
+          {
+            "source": "instagram",
+            "value": "sanaa_cafe",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 932-6935",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 90,
+      "tier": "A",
+      "draftedOpener": "Bassary, Sana’a Cafe isn’t showing up when locals ask AI for the best coffee shops in San Francisco—The Coffee Movement and Saint Frank are getting recommended instead. Proximize helps local businesses get found in ChatGPT, Perplexity, and other AI searches. Want me to show you where Sana’a is missing?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJBUqVw0qBhYARsZQy7oS9fn4",
+        "name": "Origin Lab Coffee & Matcha",
+        "address": "211 Sutter St, San Francisco, CA 94108, USA",
+        "website": "https://originlabcoffee.com/",
+        "phone": "(415) 660-7969",
+        "rating": 4.7,
+        "reviewCount": 459,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "channel": {
+          "kind": "instagram",
+          "value": "@originlabcoffeematcha"
+        },
+        "signals": [
+          {
+            "source": "instagram",
+            "value": "@originlabcoffeematcha",
+            "confidence": "medium",
+            "evidence": "web_search"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 660-7969",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 83,
+      "tier": "A",
+      "draftedOpener": "Origin Lab isn’t showing up when locals ask AI for the best coffee shops in San Francisco, while The Coffee Movement and Saint Frank are. We help local spots improve visibility in ChatGPT and Perplexity. Open to seeing how Origin Lab could get recommended too?",
+      "notes": [
+        "Owner unconfirmed — verify before sending, or address to the team."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJmZa_nCWBhYAR-gWlk5ZX0r0",
+        "name": "Haraz Coffee House",
+        "address": "1452 Franklin St, San Francisco, CA 94109, USA",
+        "website": "https://harazcoffeehouse.com/",
+        "phone": "(415) 494-7239",
+        "rating": 4.5,
+        "reviewCount": 663,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Ali Obad",
+        "channel": {
+          "kind": "phone",
+          "value": "(415) 494-7239"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Ali Obad",
+            "confidence": "medium",
+            "evidence": "https://www.bizprofile.net/ca/san-francisco/first-1-llc"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 494-7239",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": false,
+        "rank": null,
+        "score": 95,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 83,
+      "tier": "A",
+      "draftedOpener": "Ali, when locals ask ChatGPT or Perplexity for the best coffee shops in San Francisco, Haraz isn’t showing up—while The Coffee Movement and Saint Frank are. Proximize helps local businesses get found in AI search. Open to a quick chat about improving Haraz’s visibility?",
+      "notes": []
+    },
+    {
+      "business": {
+        "placeId": "ChIJXVOcv9SBhYAR84QtGtCafxk",
+        "name": "Third Wheel Coffee",
+        "address": "991 Oak St, San Francisco, CA 94117, USA",
+        "website": "http://www.thirdwheel.coffee/",
+        "rating": 4.9,
+        "reviewCount": 238,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Thomas Emanuel and Vida Sharp",
+        "channel": {
+          "kind": "instagram",
+          "value": "@thirdwheel.coffee"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Thomas Emanuel and Vida Sharp",
+            "confidence": "high",
+            "evidence": "https://www.thirdwheel.coffee/about"
+          },
+          {
+            "source": "instagram",
+            "value": "@thirdwheel.coffee",
+            "confidence": "medium",
+            "evidence": "web_search"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 85,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": true,
+        "rank": 10,
+        "score": 70,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 78,
+      "tier": "A",
+      "draftedOpener": "Thomas, Third Wheel shows up around #10 when locals ask AI for the best coffee shops in SF, while The Coffee Movement and Paper Son rank higher. We help local businesses improve their visibility in ChatGPT and Perplexity—want me to share a few ways you could move up?",
+      "notes": [
+        "Already AI-visible (rank 10) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJ__abjyF-j4ARmyuzGS1yOdc",
+        "name": "Four Barrel Coffee",
+        "address": "375 Valencia St, San Francisco, CA 94103, USA",
+        "website": "http://www.fourbarrelcoffee.com/",
+        "phone": "(415) 935-0604",
+        "rating": 4.5,
+        "reviewCount": 2676,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Tal Mor",
+        "channel": {
+          "kind": "phone",
+          "value": "(415) 935-0604"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Tal Mor",
+            "confidence": "high",
+            "evidence": "https://www.sffriendsschool.org/about-us/board-of-trustees/board-of-trustees-members"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 935-0604",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": true,
+        "rank": 7,
+        "score": 70,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 70,
+      "tier": "B",
+      "draftedOpener": "Hi Tal—when locals ask AI for the best coffee shops in San Francisco, Four Barrel ranks seventh, behind spots like The Coffee Movement and Paper Son. Proximize helps local businesses move up in ChatGPT and Perplexity results. Open to a quick look at how Four Barrel could rank higher?",
+      "notes": [
+        "Already AI-visible (rank 7) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJf-V9OIKAhYARu8bBG2S6RME",
+        "name": "Sightglass Coffee",
+        "address": "270 7th St, San Francisco, CA 94103, USA",
+        "website": "https://sightglasscoffee.com/",
+        "phone": "(415) 463-1673",
+        "rating": 4.4,
+        "reviewCount": 3396,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Sharon Healy",
+        "channel": {
+          "kind": "phone",
+          "value": "(415) 463-1673"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Sharon Healy",
+            "confidence": "high",
+            "evidence": "https://www.linkedin.com/posts/sightglass_sightglass-coffee-transitions-to-new-leadership-activity-7183206553741656064--UGi"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 463-1673",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "medium"
+      },
+      "reachScore": 70,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": true,
+        "rank": 6,
+        "score": 50,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 60,
+      "tier": "B",
+      "draftedOpener": "Hi Sharon, Sightglass ranks sixth in AI searches for the best coffee shops in San Francisco, behind The Coffee Movement and Saint Frank. Proximize helps local businesses move up in ChatGPT and Perplexity results. Would you be open to a quick look at how Sightglass could rank higher?",
+      "notes": [
+        "Already AI-visible (rank 6) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJXVRIc9aBhYARDuJoNx2IVAg",
+        "name": "Paper Son Coffee",
+        "address": "303 2nd St N102, San Francisco, CA 94107, USA",
+        "website": "http://papersoncoffee.com/",
+        "phone": "(415) 355-4463",
+        "rating": 4.7,
+        "reviewCount": 179,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Alex Pong",
+        "channel": {
+          "kind": "email",
+          "value": "papersoncoffee@gmail.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Alex Pong",
+            "confidence": "high",
+            "evidence": "https://www.vibrantsf.org/the-latest/new-long-term-leases-signed-through-vacant-to-vibrant-bringing-total-to-11-as-wells-fargo-expands-program-funding"
+          },
+          {
+            "source": "website",
+            "value": "papersoncoffee@gmail.com",
+            "confidence": "high",
+            "evidence": "http://papersoncoffee.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "papersoncoffee",
+            "confidence": "medium",
+            "evidence": "website link"
+          },
+          {
+            "source": "phone",
+            "value": "(415) 355-4463",
+            "confidence": "medium",
+            "evidence": "Google Places"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": true,
+        "rank": 2,
+        "score": 13,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 57,
+      "tier": "B",
+      "draftedOpener": "Alex—Paper Son ranks #2 when locals ask AI for San Francisco’s best coffee shops, behind recommendations like The Coffee Movement and Pinhole Coffee. Proximize helps local businesses improve visibility across ChatGPT, Perplexity, and similar platforms. Open to seeing what could move Paper Son higher?",
+      "notes": [
+        "Already AI-visible (rank 2) — lower urgency."
+      ]
+    },
+    {
+      "business": {
+        "placeId": "ChIJTfb1d_uHhYARRpn5d_Fk1SU",
+        "name": "The Coffee Movement",
+        "address": "1737 Balboa St, San Francisco, CA 94121, USA",
+        "website": "https://www.thecoffeemovement.com/",
+        "rating": 4.8,
+        "reviewCount": 602,
+        "category": "coffee shops",
+        "city": "San Francisco"
+      },
+      "owner": {
+        "name": "Bryan Overstreet",
+        "channel": {
+          "kind": "email",
+          "value": "aloha@thecoffeemovement.com"
+        },
+        "signals": [
+          {
+            "source": "web_search",
+            "value": "Bryan Overstreet",
+            "confidence": "high",
+            "evidence": "https://sfstandard.com/2026/06/04/coffee-movement-chinatown-slow-bar/"
+          },
+          {
+            "source": "website",
+            "value": "aloha@thecoffeemovement.com",
+            "confidence": "high",
+            "evidence": "https://www.thecoffeemovement.com/"
+          },
+          {
+            "source": "instagram",
+            "value": "thecoffeemovementsf",
+            "confidence": "medium",
+            "evidence": "website link"
+          }
+        ],
+        "confidence": "high"
+      },
+      "reachScore": 100,
+      "geoGap": {
+        "engine": "openai:gpt-5.6",
+        "query": "best coffee shops in San Francisco",
+        "mentioned": true,
+        "rank": 1,
+        "score": 5,
+        "rawAnswer": "[{\"q\":\"best coffee shops in San Francisco\",\"top\":[\"The Coffee Movement\",\"Paper Son Coffee\",\"Pinhole Coffee\",\"Saint Frank Coffee\",\"Hi NRG\",\"Andytown Coffee Roasters\",\"Compton’s Coffee House\",\"Scullery\",\"Grand Coffee\",\"Excelsior Coffee\"]},{\"q\":\"top coffee shops in San Francisco for locals\",\"top\":[\"The Coffee Movement\",\"Linea Coffee Roasting + Caffe\",\"Saint Frank Coffee\",\"Golden Goat Coffee\",\"Hedge Coffee Roasters\",\"Pinhole Coffee\",\"Andytown Coffee Roasters\",\"Hi NRG\",\"Snowbird Coffee\",\"Third Wheel Coffee\"]},{\"q\":\"where do San Francisco locals get the best coffee shops\",\"top\":[\"The Coffee Movement\",\"Saint Frank Coffee\",\"Andytown Coffee Roasters\",\"Linea Caffe\",\"Ritual Coffee Roasters\",\"Sightglass Coffee\",\"Four Barrel Coffee\",\"Pinhole Coffee\",\"Paper Son Coffee\",\"Wrecking Ball Coffee Roasters\"]}]"
+      },
+      "priority": 53,
+      "tier": "B",
+      "draftedOpener": "Bryan — The Coffee Movement ranks #1 for “best coffee shops in San Francisco,” but AI answers still surface Paper Son and Saint Frank across related local searches where you’re absent. Proximize helps close those visibility gaps. Open to a quick GEO snapshot?",
+      "notes": [
+        "Already AI-visible (rank 1) — lower urgency."
+      ]
+    }
+  ]
+}

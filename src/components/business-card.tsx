@@ -1,23 +1,19 @@
 "use client";
 
 import { useState } from "react";
-import type { Business, Owner, ScoredLead } from "@/lib/types";
+import type { GeoGap, Owner, ScoredLead } from "@/lib/types";
 
-function geoChip(score: number): string {
-  if (score >= 70) return "bg-rose-50 text-rose-700 border-rose-200";
-  if (score >= 40) return "bg-amber-50 text-amber-700 border-amber-200";
-  return "bg-emerald-50 text-emerald-700 border-emerald-200";
-}
 const TIER_STYLES: Record<ScoredLead["tier"], string> = {
-  A: "bg-neutral-900 text-white",
-  B: "bg-neutral-200 text-neutral-700",
-  C: "bg-neutral-100 text-neutral-400",
+  A: "bg-accent text-white",
+  B: "border border-line text-ink",
+  C: "border border-line text-faint",
 };
-const CONF_STYLES: Record<Owner["confidence"], string> = {
-  high: "bg-emerald-50 text-emerald-700 border-emerald-200",
-  medium: "bg-amber-50 text-amber-700 border-amber-200",
-  low: "bg-neutral-100 text-neutral-500 border-neutral-200",
-};
+
+function geoColor(score: number): string {
+  if (score >= 70) return "var(--color-accent)";
+  if (score >= 40) return "var(--color-amber)";
+  return "var(--color-visible)";
+}
 
 function hostname(url?: string): string | undefined {
   if (!url) return undefined;
@@ -27,6 +23,7 @@ function hostname(url?: string): string | undefined {
     return url;
   }
 }
+
 function channelLabel(channel: NonNullable<Owner["channel"]>): { label: string; href?: string } {
   const h = channel.value.replace(/^@/, "");
   switch (channel.kind) {
@@ -37,8 +34,25 @@ function channelLabel(channel: NonNullable<Owner["channel"]>): { label: string; 
     case "phone":
       return { label: `☎ ${channel.value}`, href: `tel:${channel.value}` };
     case "website_form":
-      return { label: "Website contact form", href: channel.value };
+      return { label: "Website form", href: channel.value };
   }
+}
+
+function competitors(geoGap: GeoGap): string[] {
+  try {
+    const lists = JSON.parse(geoGap.rawAnswer) as { q: string; top: string[] }[];
+    return Array.from(new Set(lists.flatMap((l) => l.top))).slice(0, 8);
+  } catch {
+    return [];
+  }
+}
+
+function Meter({ value, color }: { value: number; color: string }) {
+  return (
+    <div className="h-1.5 w-full overflow-hidden rounded-full bg-line">
+      <div className="h-full rounded-full" style={{ width: `${Math.max(3, value)}%`, background: color }} />
+    </div>
+  );
 }
 
 function CopyButton({ text }: { text: string }) {
@@ -50,22 +64,27 @@ function CopyButton({ text }: { text: string }) {
         setCopied(true);
         setTimeout(() => setCopied(false), 1500);
       }}
-      className="shrink-0 rounded-md border border-neutral-200 px-2 py-1 text-xs text-neutral-600 hover:bg-neutral-50"
+      className="shrink-0 rounded-md border border-line px-2 py-0.5 text-xs text-muted transition-colors hover:bg-paper"
     >
-      {copied ? "Copied" : "Copy"}
+      {copied ? "Copied ✓" : "Copy"}
     </button>
   );
 }
 
 interface Props {
-  business: Business;
-  rank: number;
   lead?: ScoredLead;
+  rank: number;
+  fallbackName?: string;
+  fallbackAddress?: string;
   enriching?: boolean;
+  index?: number;
 }
 
-export function BusinessCard({ business, rank, lead, enriching }: Props) {
-  const site = hostname(business.website);
+export function BusinessCard({ lead, rank, fallbackName, fallbackAddress, enriching, index = 0 }: Props) {
+  const business = lead?.business;
+  const name = business?.name ?? fallbackName ?? "";
+  const address = business?.address ?? fallbackAddress ?? "";
+  const site = hostname(business?.website);
   const owner = lead?.owner;
   const geoGap = lead?.geoGap;
   const evidence = owner?.signals.find((s) => s.source === "web_search")?.evidence;
@@ -73,81 +92,107 @@ export function BusinessCard({ business, rank, lead, enriching }: Props) {
   const channel = owner?.channel ? channelLabel(owner.channel) : undefined;
 
   return (
-    <li className="flex items-start gap-4 rounded-xl border border-neutral-200 bg-white p-4 transition-shadow hover:shadow-sm">
-      <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-neutral-100 font-mono text-xs text-neutral-500">
-        {rank}
-      </div>
-      <div className="min-w-0 flex-1">
-        <div className="flex items-baseline justify-between gap-3">
-          <h3 className="truncate font-semibold text-neutral-900">{business.name}</h3>
-          <div className="flex shrink-0 items-center gap-2 text-sm">
-            {business.rating != null && (
-              <span className="text-neutral-500">
-                ★ {business.rating.toFixed(1)}
-                {business.reviewCount != null && <span className="text-neutral-400"> · {business.reviewCount}</span>}
-              </span>
-            )}
+    <li
+      className="animate-rise rounded-2xl border border-line bg-panel p-5 transition-shadow hover:shadow-[0_2px_24px_rgba(20,17,15,0.06)]"
+      style={{ animationDelay: `${Math.min(index, 8) * 45}ms` }}
+    >
+      <div className="flex gap-4">
+        <div className="w-6 shrink-0 pt-1 font-mono text-sm text-faint">{String(rank).padStart(2, "0")}</div>
+        <div className="min-w-0 flex-1">
+          {/* Header */}
+          <div className="flex items-baseline justify-between gap-3">
+            <h3 className="truncate text-lg font-semibold text-ink">{name}</h3>
             {lead && (
-              <span className={`rounded px-1.5 py-0.5 text-xs font-semibold ${TIER_STYLES[lead.tier]}`} title={`priority ${lead.priority}`}>
+              <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-semibold ${TIER_STYLES[lead.tier]}`}>
                 {lead.tier} · {lead.priority}
               </span>
             )}
           </div>
-        </div>
-        <p className="mt-0.5 truncate text-sm text-neutral-500">{business.address}</p>
-        <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-          {site && (
-            <a href={business.website} target="_blank" rel="noopener noreferrer" className="text-emerald-700 hover:underline">
-              {site}
-            </a>
-          )}
-          {business.phone && <span className="text-neutral-500">{business.phone}</span>}
-        </div>
+          <p className="mt-0.5 flex items-center gap-2 truncate text-sm text-muted">
+            {business?.rating != null && <span className="text-ink">★ {business.rating.toFixed(1)}</span>}
+            <span className="truncate">{address}</span>
+          </p>
 
-        {geoGap && (
-          <div className="mt-2 flex items-center gap-2 text-sm">
-            <span className={`rounded border px-1.5 py-0.5 text-xs font-medium ${geoChip(geoGap.score)}`}>GEO gap {geoGap.score}</span>
-            <span className="text-neutral-500">{geoGap.mentioned ? `AI-visible · best #${geoGap.rank}` : "Invisible in AI search"}</span>
-          </div>
-        )}
-
-        <div className="mt-3 border-t border-neutral-100 pt-3">
-          {enriching && !owner ? (
-            <p className="text-sm text-neutral-400">Finding owner…</p>
-          ) : owner ? (
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-              <span className="font-medium text-neutral-800">
-                {owner.name ?? <span className="text-neutral-400">Owner unconfirmed</span>}
-              </span>
-              <span className={`rounded border px-1.5 py-0.5 text-xs ${CONF_STYLES[owner.confidence]}`}>{owner.confidence}</span>
-              {channel &&
-                (channel.href ? (
-                  <a href={channel.href} target="_blank" rel="noopener noreferrer" className="text-neutral-600 hover:underline">
-                    {channel.label}
-                  </a>
-                ) : (
-                  <span className="text-neutral-600">{channel.label}</span>
-                ))}
-              {showEvidence && (
-                <a href={evidence} target="_blank" rel="noopener noreferrer" className="text-xs text-neutral-400 hover:underline">
-                  source ↗
-                </a>
-              )}
-              {lead && <span className="ml-auto text-xs text-neutral-400">reach {lead.reachScore}</span>}
+          {/* Signal meters */}
+          {lead && geoGap && (
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              <div>
+                <div className="mb-1 flex items-baseline justify-between text-xs">
+                  <span className="font-medium text-ink">
+                    {geoGap.mentioned ? `AI-visible · #${geoGap.rank}` : "Invisible in AI search"}
+                  </span>
+                  <span className="font-mono text-faint">gap {geoGap.score}</span>
+                </div>
+                <Meter value={geoGap.score} color={geoColor(geoGap.score)} />
+              </div>
+              <div>
+                <div className="mb-1 flex items-baseline justify-between text-xs">
+                  <span className="font-medium text-ink">Reachability</span>
+                  <span className="font-mono text-faint">{lead.reachScore}</span>
+                </div>
+                <Meter value={lead.reachScore} color="var(--color-ink)" />
+              </div>
             </div>
-          ) : null}
+          )}
 
+          {/* Owner */}
+          <div className="mt-4">
+            {enriching && !owner ? (
+              <p className="text-sm text-faint">Scoring lead…</p>
+            ) : owner ? (
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+                <span className="font-medium text-ink">{owner.name ?? <span className="text-faint">Owner unconfirmed</span>}</span>
+                {channel &&
+                  (channel.href ? (
+                    <a href={channel.href} target="_blank" rel="noopener noreferrer" className="text-muted hover:text-accent hover:underline">
+                      {channel.label}
+                    </a>
+                  ) : (
+                    <span className="text-muted">{channel.label}</span>
+                  ))}
+                {site && (
+                  <a href={business?.website} target="_blank" rel="noopener noreferrer" className="text-muted hover:underline">
+                    {site}
+                  </a>
+                )}
+                {showEvidence && (
+                  <a href={evidence} target="_blank" rel="noopener noreferrer" className="text-xs text-faint hover:underline">
+                    source ↗
+                  </a>
+                )}
+              </div>
+            ) : null}
+          </div>
+
+          {/* Opener */}
           {lead?.draftedOpener && (
-            <div className="mt-3 rounded-lg bg-neutral-50 p-3">
-              <div className="mb-1 flex items-center justify-between">
-                <span className="text-xs font-medium uppercase tracking-wide text-neutral-400">Drafted opener</span>
+            <div className="mt-4 rounded-xl border border-line bg-paper p-4">
+              <div className="mb-1.5 flex items-center justify-between">
+                <span className="font-mono text-[11px] uppercase tracking-wider text-faint">Drafted opener → {owner?.channel?.kind ?? "email"}</span>
                 <CopyButton text={lead.draftedOpener} />
               </div>
-              <p className="text-sm text-neutral-700">{lead.draftedOpener}</p>
-              {lead.notes.length > 0 && (
-                <p className="mt-2 text-xs text-amber-700">⚠ {lead.notes.join(" ")}</p>
-              )}
+              <p className="text-sm leading-relaxed text-ink">{lead.draftedOpener}</p>
+              {lead.notes.length > 0 && <p className="mt-2 text-xs text-accent">⚠ {lead.notes.join(" ")}</p>}
             </div>
+          )}
+
+          {/* Evidence reveal */}
+          {geoGap && competitors(geoGap).length > 0 && (
+            <details className="group mt-3">
+              <summary className="cursor-pointer list-none font-mono text-[11px] uppercase tracking-wider text-faint hover:text-muted">
+                ↳ why — the AI&apos;s actual answer
+              </summary>
+              <div className="mt-2 rounded-xl bg-paper p-3 text-sm text-muted">
+                When locals ask AI for the best {business?.category} in {business?.city}, it names:
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {competitors(geoGap).map((c) => (
+                    <span key={c} className="rounded-full border border-line bg-panel px-2 py-0.5 text-xs text-ink">
+                      {c}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </details>
           )}
         </div>
       </div>
