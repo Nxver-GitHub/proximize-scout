@@ -1,12 +1,17 @@
 "use client";
 
 import { useState } from "react";
-import type { Business } from "@/lib/types";
+import type { Business, Owner } from "@/lib/types";
 import { BusinessCard } from "@/components/business-card";
 
 interface SearchResult {
   businesses: Business[];
   count: number;
+}
+interface OwnerEntry {
+  placeId: string;
+  owner: Owner;
+  reachScore: number;
 }
 
 export function Scout() {
@@ -14,13 +19,37 @@ export function Scout() {
   const [category, setCategory] = useState("coffee shops");
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
   const [result, setResult] = useState<SearchResult | null>(null);
+  const [owners, setOwners] = useState<Record<string, OwnerEntry>>({});
+  const [enriching, setEnriching] = useState(false);
   const [error, setError] = useState<string>("");
+
+  async function enrich(businesses: Business[]) {
+    setEnriching(true);
+    try {
+      const res = await fetch("/api/enrich", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ businesses }),
+      });
+      const data = await res.json();
+      if (res.ok && Array.isArray(data.owners)) {
+        const map: Record<string, OwnerEntry> = {};
+        for (const o of data.owners as OwnerEntry[]) map[o.placeId] = o;
+        setOwners(map);
+      }
+    } catch {
+      // Owner enrichment is best-effort; the business list still stands.
+    } finally {
+      setEnriching(false);
+    }
+  }
 
   async function runSearch(e: React.FormEvent) {
     e.preventDefault();
     if (!category.trim()) return;
     setStatus("loading");
     setError("");
+    setOwners({});
     try {
       const params = new URLSearchParams({ city, category });
       const res = await fetch(`/api/search?${params}`);
@@ -28,6 +57,7 @@ export function Scout() {
       if (!res.ok) throw new Error(data.error ?? "Search failed");
       setResult(data as SearchResult);
       setStatus("done");
+      void enrich((data as SearchResult).businesses);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Search failed");
       setStatus("error");
@@ -57,19 +87,25 @@ export function Scout() {
       </form>
 
       {status === "error" && (
-        <p className="mt-4 rounded-lg bg-red-50 px-4 py-3 text-left text-sm text-red-700">
-          {error}
-        </p>
+        <p className="mt-4 rounded-lg bg-red-50 px-4 py-3 text-left text-sm text-red-700">{error}</p>
       )}
 
       {status === "done" && result && (
         <div className="mt-8 text-left">
           <p className="mb-3 text-sm text-neutral-500">
             {result.count} {category} found in {city}.
+            {enriching && <span className="text-neutral-400"> · finding owners…</span>}
           </p>
           <ul className="space-y-3">
             {result.businesses.map((b, i) => (
-              <BusinessCard key={b.placeId} business={b} rank={i + 1} />
+              <BusinessCard
+                key={b.placeId}
+                business={b}
+                rank={i + 1}
+                owner={owners[b.placeId]?.owner}
+                reachScore={owners[b.placeId]?.reachScore}
+                enriching={enriching}
+              />
             ))}
           </ul>
         </div>

@@ -21,7 +21,7 @@ export interface Business {
 
 /** One evidence-bearing signal that helps identify/reach the owner. */
 export type OwnerSignalSource =
-  | "places_review_reply"
+  | "web_search"
   | "website"
   | "instagram"
   | "phone";
