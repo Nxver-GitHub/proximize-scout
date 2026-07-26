@@ -23,14 +23,46 @@ function stripHtml(html: string): string {
     .trim();
 }
 
-async function fetchText(url: string, timeoutMs = 6000): Promise<string> {
+// SSRF guard: only fetch public http(s) hosts — block localhost, private ranges,
+// link-local/cloud-metadata (169.254.*), and IPv6 literals.
+export function isSafePublicUrl(raw: string): boolean {
+  let url: URL;
+  try {
+    url = new URL(raw);
+  } catch {
+    return false;
+  }
+  if (url.protocol !== "http:" && url.protocol !== "https:") return false;
+  const host = url.hostname.toLowerCase();
+  if (host === "localhost" || host.endsWith(".local") || host.endsWith(".internal")) return false;
+  if (host === "metadata.google.internal") return false;
+  if (host.includes(":")) return false; // IPv6 literal (::1, fc00::, …)
+  if (/^\d+\.\d+\.\d+\.\d+$/.test(host)) {
+    const p = host.split(".").map(Number);
+    if (p[0] === 10 || p[0] === 127 || p[0] === 0 || p[0] >= 224) return false;
+    if (p[0] === 169 && p[1] === 254) return false; // link-local / metadata
+    if (p[0] === 172 && p[1] >= 16 && p[1] <= 31) return false;
+    if (p[0] === 192 && p[1] === 168) return false;
+  }
+  return true;
+}
+
+// Redirect-aware, SSRF-guarded fetch: validates the URL and every redirect hop.
+async function fetchText(url: string, timeoutMs = 6000, hops = 0): Promise<string> {
+  if (hops > 2 || !isSafePublicUrl(url)) return "";
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
     const res = await fetch(url, {
       signal: ctrl.signal,
+      redirect: "manual",
       headers: { "User-Agent": "ProximizeScout/1.0 (+prospecting)" },
     });
+    if (res.status >= 300 && res.status < 400) {
+      const loc = res.headers.get("location");
+      if (!loc) return "";
+      return fetchText(new URL(loc, url).toString(), timeoutMs, hops + 1);
+    }
     if (!res.ok) return "";
     const html = await res.text();
     return html.slice(0, 200_000); // cap size
