@@ -1,4 +1,4 @@
-import { SearchBar } from "@/components/search-bar";
+import { Scout } from "@/components/scout";
 
 const STEPS = [
   { n: "01", title: "Find", body: "Pull local businesses by city + category from Google Places." },
@@ -23,8 +23,8 @@ export default function Home() {
           There&apos;s no &ldquo;Head of RevOps at Tony&apos;s Tacos.&rdquo; Scout finds the owner
           LinkedIn can&apos;t — and scores who most needs to be found in AI search.
         </p>
-        <div className="mx-auto mt-10 max-w-xl">
-          <SearchBar />
+        <div className="mx-auto mt-10 max-w-2xl">
+          <Scout />
         </div>
         <p className="mt-3 text-sm text-neutral-500">
           Demo: restaurants &amp; cafes in San Francisco.
