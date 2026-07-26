@@ -93,11 +93,11 @@ export function BusinessCard({ lead, rank, fallbackName, fallbackAddress, enrich
 
   return (
     <li
-      className="animate-rise rounded-2xl border border-line bg-panel p-5 transition-shadow hover:shadow-[0_2px_24px_rgba(20,17,15,0.06)]"
+      className="animate-rise rounded-2xl border border-line bg-panel p-4 transition-shadow hover:shadow-[0_2px_24px_rgba(20,17,15,0.06)] sm:p-5"
       style={{ animationDelay: `${Math.min(index, 8) * 45}ms` }}
     >
-      <div className="flex gap-4">
-        <div className="w-6 shrink-0 pt-1 font-mono text-sm text-faint">{String(rank).padStart(2, "0")}</div>
+      <div className="flex gap-3 sm:gap-4">
+        <div className="w-5 shrink-0 pt-1 font-mono text-sm text-faint sm:w-6">{String(rank).padStart(2, "0")}</div>
         <div className="min-w-0 flex-1">
           {/* Header */}
           <div className="flex items-baseline justify-between gap-3">

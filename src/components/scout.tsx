@@ -76,18 +76,18 @@ export function Scout({ initial }: { initial: Demo }) {
         ))}
       </div>
 
-      <form onSubmit={runLive} className="mx-auto mt-3 flex max-w-md items-center gap-2">
+      <form onSubmit={runLive} className="mx-auto mt-3 flex max-w-md flex-col items-stretch gap-2 sm:flex-row sm:items-center">
         <input
           value={custom}
           onChange={(e) => setCustom(e.target.value)}
           placeholder="…or scout any category live (e.g. ramen, barbershops)"
           disabled={busy}
-          className="flex-1 rounded-full border border-line bg-panel px-4 py-2 text-sm text-ink outline-none placeholder:text-faint focus:border-ink disabled:opacity-50"
+          className="min-w-0 flex-1 rounded-full border border-line bg-panel px-4 py-2.5 text-base text-ink outline-none placeholder:text-faint focus:border-ink disabled:opacity-50 sm:py-2 sm:text-sm"
         />
         <button
           type="submit"
           disabled={busy || !custom.trim()}
-          className="rounded-full bg-accent px-4 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90 disabled:opacity-40"
+          className="shrink-0 rounded-full bg-accent px-4 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90 disabled:opacity-40 sm:py-2"
         >
           {live === "searching" ? "Finding…" : live === "scoring" ? "Scoring…" : "Scout live"}
         </button>

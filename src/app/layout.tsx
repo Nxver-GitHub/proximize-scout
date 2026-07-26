@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Fraunces } from "next/font/google";
 import "./globals.css";
 
@@ -22,6 +22,12 @@ export const metadata: Metadata = {
   title: "Proximize Scout — Prospecting for the physical world",
   description:
     "Find the owner LinkedIn can't. Scout finds local-business decision-makers and scores who most needs to be found in AI search.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#fbfaf8",
 };
 
 export default function RootLayout({

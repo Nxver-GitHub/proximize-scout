@@ -16,15 +16,15 @@ export default function Home() {
       <div className="hero-glow pointer-events-none absolute inset-x-0 top-0 -z-10 h-[420px]" />
 
       {/* Hero */}
-      <section className="mx-auto max-w-3xl px-6 pt-20 text-center sm:pt-28">
+      <section className="mx-auto max-w-3xl px-6 pt-16 text-center sm:pt-28">
         <span className="inline-flex items-center gap-2 rounded-full border border-line bg-panel px-3 py-1 text-xs font-medium text-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-accent" />
           Proximize Scout
         </span>
-        <h1 className="mt-6 text-balance font-display text-5xl font-light leading-[1.05] tracking-tight text-ink sm:text-6xl">
+        <h1 className="mt-6 text-balance font-display text-[2.5rem] font-light leading-[1.08] tracking-tight text-ink sm:text-6xl sm:leading-[1.05]">
           Prospecting for the <span className="text-accent italic">physical world</span>.
         </h1>
-        <p className="mx-auto mt-5 max-w-xl text-pretty text-lg leading-relaxed text-muted">
+        <p className="mx-auto mt-5 max-w-xl text-pretty text-base leading-relaxed text-muted sm:text-lg">
           There&apos;s no &ldquo;Head of RevOps at Tony&apos;s Tacos.&rdquo; Scout finds the owner LinkedIn
           can&apos;t — and scores who most needs to be found in AI search.
         </p>
