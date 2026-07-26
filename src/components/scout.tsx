@@ -108,7 +108,7 @@ export function Scout({ initial }: { initial: Demo }) {
           </h2>
           <span className="hidden font-mono text-xs text-faint sm:inline">tier · priority = ½ GEO gap + ½ reach</span>
         </div>
-        <ul className="grid gap-3">
+        <ul className="grid grid-cols-1 gap-3">
           {leads.map((lead, i) => (
             <BusinessCard key={lead.business.placeId} rank={i + 1} lead={lead} index={i} />
           ))}

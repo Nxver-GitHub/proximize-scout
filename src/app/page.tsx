@@ -39,7 +39,7 @@ export default function Home() {
       <section className="border-t border-line bg-panel/50">
         <div className="mx-auto max-w-4xl px-6 py-14">
           <p className="mb-6 font-mono text-xs uppercase tracking-wider text-faint">How Scout works</p>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {STEPS.map((s) => (
               <div key={s.n}>
                 <div className="font-mono text-xs text-accent">{s.n}</div>

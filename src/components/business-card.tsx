@@ -101,21 +101,21 @@ export function BusinessCard({ lead, rank, fallbackName, fallbackAddress, enrich
         <div className="min-w-0 flex-1">
           {/* Header */}
           <div className="flex items-baseline justify-between gap-3">
-            <h3 className="truncate text-lg font-semibold text-ink">{name}</h3>
+            <h3 className="min-w-0 truncate text-lg font-semibold text-ink">{name}</h3>
             {lead && (
               <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-semibold ${TIER_STYLES[lead.tier]}`}>
                 {lead.tier} · {lead.priority}
               </span>
             )}
           </div>
-          <p className="mt-0.5 flex items-center gap-2 truncate text-sm text-muted">
-            {business?.rating != null && <span className="text-ink">★ {business.rating.toFixed(1)}</span>}
-            <span className="truncate">{address}</span>
+          <p className="mt-0.5 flex items-center gap-2 text-sm text-muted">
+            {business?.rating != null && <span className="shrink-0 text-ink">★ {business.rating.toFixed(1)}</span>}
+            <span className="min-w-0 truncate">{address}</span>
           </p>
 
           {/* Signal meters */}
           {lead && geoGap && (
-            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
               <div>
                 <div className="mb-1 flex items-baseline justify-between text-xs">
                   <span className="font-medium text-ink">
@@ -140,23 +140,23 @@ export function BusinessCard({ lead, rank, fallbackName, fallbackAddress, enrich
             {enriching && !owner ? (
               <p className="text-sm text-faint">Scoring lead…</p>
             ) : owner ? (
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-                <span className="font-medium text-ink">{owner.name ?? <span className="text-faint">Owner unconfirmed</span>}</span>
+              <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+                <span className="min-w-0 break-words font-medium text-ink">{owner.name ?? <span className="text-faint">Owner unconfirmed</span>}</span>
                 {channel &&
                   (channel.href ? (
-                    <a href={channel.href} target="_blank" rel="noopener noreferrer" className="text-muted hover:text-accent hover:underline">
+                    <a href={channel.href} target="_blank" rel="noopener noreferrer" className="min-w-0 break-all text-muted hover:text-accent hover:underline">
                       {channel.label}
                     </a>
                   ) : (
-                    <span className="text-muted">{channel.label}</span>
+                    <span className="min-w-0 break-all text-muted">{channel.label}</span>
                   ))}
                 {site && (
-                  <a href={business?.website} target="_blank" rel="noopener noreferrer" className="text-muted hover:underline">
+                  <a href={business?.website} target="_blank" rel="noopener noreferrer" className="min-w-0 break-all text-muted hover:underline">
                     {site}
                   </a>
                 )}
                 {showEvidence && (
-                  <a href={evidence} target="_blank" rel="noopener noreferrer" className="text-xs text-faint hover:underline">
+                  <a href={evidence} target="_blank" rel="noopener noreferrer" className="shrink-0 text-xs text-faint hover:underline">
                     source ↗
                   </a>
                 )}
