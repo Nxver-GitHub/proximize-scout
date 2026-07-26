@@ -1,4 +1,10 @@
-import type { Business, Owner } from "@/lib/types";
+import type { Business, GeoGap, Owner } from "@/lib/types";
+
+function geoChip(score: number): string {
+  if (score >= 70) return "bg-rose-50 text-rose-700 border-rose-200"; // very invisible = big opportunity
+  if (score >= 40) return "bg-amber-50 text-amber-700 border-amber-200";
+  return "bg-emerald-50 text-emerald-700 border-emerald-200"; // already visible = low need
+}
 
 function hostname(url?: string): string | undefined {
   if (!url) return undefined;
@@ -33,10 +39,11 @@ interface Props {
   rank: number;
   owner?: Owner;
   reachScore?: number;
+  geoGap?: GeoGap;
   enriching?: boolean;
 }
 
-export function BusinessCard({ business, rank, owner, reachScore, enriching }: Props) {
+export function BusinessCard({ business, rank, owner, reachScore, geoGap, enriching }: Props) {
   const site = hostname(business.website);
   const evidence = owner?.signals.find((s) => s.source === "web_search")?.evidence;
   const showEvidence = evidence && /^https?:\/\//.test(evidence);
@@ -66,6 +73,17 @@ export function BusinessCard({ business, rank, owner, reachScore, enriching }: P
           )}
           {business.phone && <span className="text-neutral-500">{business.phone}</span>}
         </div>
+
+        {geoGap && (
+          <div className="mt-2 flex items-center gap-2 text-sm">
+            <span className={`rounded border px-1.5 py-0.5 text-xs font-medium ${geoChip(geoGap.score)}`}>
+              GEO gap {geoGap.score}
+            </span>
+            <span className="text-neutral-500">
+              {geoGap.mentioned ? `AI-visible · best #${geoGap.rank}` : "Invisible in AI search"}
+            </span>
+          </div>
+        )}
 
         {/* Owner panel */}
         <div className="mt-3 border-t border-neutral-100 pt-3">

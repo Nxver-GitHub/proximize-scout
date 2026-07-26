@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { findOwner } from "@/lib/owner";
+import { geoRankings, scoreGeoGap } from "@/lib/geo";
 import type { Business } from "@/lib/types";
 
 export const maxDuration = 120; // owner triangulation does web calls per business
@@ -31,12 +32,24 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "businesses[] is required" }, { status: 400 });
   }
 
+  const list = businesses.slice(0, 20);
+  const { category, city } = list[0];
+
   try {
-    const owners = await mapLimit(businesses.slice(0, 20), 5, async (b) => {
-      const { owner, reachScore } = await findOwner(b);
-      return { placeId: b.placeId, owner, reachScore };
-    });
-    return NextResponse.json({ owners });
+    // GEO rankings run ONCE per (category, city); owner triangulation runs per business.
+    const [lists, owners] = await Promise.all([
+      geoRankings(category, city),
+      mapLimit(list, 5, async (b) => {
+        const { owner, reachScore } = await findOwner(b);
+        return { placeId: b.placeId, owner, reachScore };
+      }),
+    ]);
+
+    const entries = owners.map((o, i) => ({
+      ...o,
+      geoGap: scoreGeoGap(list[i], lists),
+    }));
+    return NextResponse.json({ owners: entries });
   } catch (err) {
     const message = err instanceof Error ? err.message : "enrich failed";
     console.error("[/api/enrich]", message);

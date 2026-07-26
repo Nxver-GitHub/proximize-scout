@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { Business, Owner } from "@/lib/types";
+import type { Business, GeoGap, Owner } from "@/lib/types";
 import { BusinessCard } from "@/components/business-card";
 
 interface SearchResult {
@@ -12,6 +12,7 @@ interface OwnerEntry {
   placeId: string;
   owner: Owner;
   reachScore: number;
+  geoGap?: GeoGap;
 }
 
 export function Scout() {
@@ -104,6 +105,7 @@ export function Scout() {
                 rank={i + 1}
                 owner={owners[b.placeId]?.owner}
                 reachScore={owners[b.placeId]?.reachScore}
+                geoGap={owners[b.placeId]?.geoGap}
                 enriching={enriching}
               />
             ))}
